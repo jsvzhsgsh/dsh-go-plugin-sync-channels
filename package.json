@@ -1,7 +1,7 @@
 {
   "name": "local-sync-channels",
   "version": "0.1.0",
-  "license": "MIT",
+  "private": true,
   "type": "module",
   "main": "lib/index.js",
   "dsh": {
@@ -17,6 +17,12 @@
     "title": { "zh": "渠道同步", "en": "Channel sync" },
     "icon": "cloud",
     "contributes": {
+      "composer.strip": [
+        {
+          "id": "channel-status",
+          "icon": "cloud"
+        }
+      ],
       "composer.actions": [
         {
           "id": "sync-channels",
